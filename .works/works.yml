@@ -5,15 +5,27 @@ items_name: Items
 paging_mode: paging
 copyright_year: 2026
 name: Awesome Internal Tools
-initial_prompt: "A curated directory of internal-tool, admin-panel and low-code
-  app builders (Retool alternatives). Include products such as Retool, Appsmith,
-  ToolJet, Budibase, Superblocks, NocoBase, Refine, React Admin, Windmill, ILLA
-  Cloud, Softr, Airtable Interfaces, plus other notable commercial and
-  open-source options. Categories: Internal Tool Builders, Open-Source Admin
-  Panels, Low-Code App Platforms, Database UIs, Workflow Apps, AI App Builders
-  for Internal Tools. For every item capture the official website, a short
-  factual description, pricing model (free, freemium, paid, open source),
-  deployment (cloud or self-hosted), key features and integrations."
+initial_prompt: |-
+  A curated directory of internal-tool, admin-panel and low-code app builders (Retool alternatives). Include products such as Retool, Appsmith, ToolJet, Budibase, Superblocks, NocoBase, Refine, React Admin, Windmill, ILLA Cloud, Softr, Airtable Interfaces, plus other notable commercial and open-source options. Categories: Internal Tool Builders, Open-Source Admin Panels, Low-Code App Platforms, Database UIs, Workflow Apps, AI App Builders for Internal Tools. For every item capture the official website, a short factual description, pricing model (free, freemium, paid, open source), deployment (cloud or self-hosted), key features and integrations.
+
+  Initial categories: Internal Tool Builders; Open-Source Admin Panels; Low-Code App Platforms; Database UIs; Workflow Apps; AI App Builders for Internal Tools.
+  Target keywords: internal tool builder, retool alternatives, admin panel builder, low-code internal tools.
+
+  Start with these source lists (use the raw README link for GitHub lists):
+  - https://zapier.com/blog/best-internal-tool-builder/
+  - https://www.opensourcealternative.to/category/internal-tool
+  - https://openalternative.co/categories/developer-tools/frameworks-platforms/low-code-no-code
+  - https://awesome-selfhosted.net/tags/software-development---low-code.html
+  - https://github.com/ripienaar/free-for-dev#low-code-platform
+  - https://raw.githubusercontent.com/kairichard/awesome-nocode-lowcode/HEAD/README.md
+  - https://github.com/topics/internal-tools
+
+  Inclusion rules: every item is a real product, service, open-source project or platform in scope; never a statistic, quote, blog post, person or general concept.
+  One item per product. The item URL is the official website (never an affiliate link, review-site page or "top 10" article). Skip discontinued products and sites that no longer resolve.
+  Descriptions: 2-4 factual sentences, no hype; state the pricing model; for open source state the license and link the repository.
+  Each item gets exactly one primary category from the initial categories; do not create near-duplicate categories.
+  Tags where they apply: Open Source, Self-Hosted, Free Plan, Freemium, Paid, Enterprise, API, AI-Powered, plus niche-specific ones.
+  Never use G2, Capterra, GetApp, TrustRadius, AlternativeTo, Product Hunt, SourceForge/Slashdot, There's An AI For That or Toolify as sources.
 website_repo: ever-works/awesome-internal-tools-website
 company_website: https://internal-tools.ever.works
 settings:
@@ -31,8 +43,65 @@ pagination:
 custom_menu:
   header: []
   footer: []
-version: 0.1.0
+version: 0.1.1
 activity_sync:
   mode: pull
 providers:
   pipeline: agent-pipeline
+metadata:
+  last_request_data:
+    generation_method: create-update
+    update_with_pull_request: false
+    website_repository_creation_method: create-using-template
+    name: Awesome Internal Tools
+    prompt: |-
+      A curated directory of internal-tool, admin-panel and low-code app builders (Retool alternatives). Include products such as Retool, Appsmith, ToolJet, Budibase, Superblocks, NocoBase, Refine, React Admin, Windmill, ILLA Cloud, Softr, Airtable Interfaces, plus other notable commercial and open-source options. Categories: Internal Tool Builders, Open-Source Admin Panels, Low-Code App Platforms, Database UIs, Workflow Apps, AI App Builders for Internal Tools. For every item capture the official website, a short factual description, pricing model (free, freemium, paid, open source), deployment (cloud or self-hosted), key features and integrations.
+
+      Initial categories: Internal Tool Builders; Open-Source Admin Panels; Low-Code App Platforms; Database UIs; Workflow Apps; AI App Builders for Internal Tools.
+      Target keywords: internal tool builder, retool alternatives, admin panel builder, low-code internal tools.
+
+      Start with these source lists (use the raw README link for GitHub lists):
+      - https://zapier.com/blog/best-internal-tool-builder/
+      - https://www.opensourcealternative.to/category/internal-tool
+      - https://openalternative.co/categories/developer-tools/frameworks-platforms/low-code-no-code
+      - https://awesome-selfhosted.net/tags/software-development---low-code.html
+      - https://github.com/ripienaar/free-for-dev#low-code-platform
+      - https://raw.githubusercontent.com/kairichard/awesome-nocode-lowcode/HEAD/README.md
+      - https://github.com/topics/internal-tools
+
+      Inclusion rules: every item is a real product, service, open-source project or platform in scope; never a statistic, quote, blog post, person or general concept.
+      One item per product. The item URL is the official website (never an affiliate link, review-site page or "top 10" article). Skip discontinued products and sites that no longer resolve.
+      Descriptions: 2-4 factual sentences, no hype; state the pricing model; for open source state the license and link the repository.
+      Each item gets exactly one primary category from the initial categories; do not create near-duplicate categories.
+      Tags where they apply: Open Source, Self-Hosted, Free Plan, Freemium, Paid, Enterprise, API, AI-Powered, plus niche-specific ones.
+      Never use G2, Capterra, GetApp, TrustRadius, AlternativeTo, Product Hunt, SourceForge/Slashdot, There's An AI For That or Toolify as sources.
+    model: nvidia/nemotron-3.5-super-vl:free
+    providers:
+      pipeline: agent-pipeline
+    pluginConfig:
+      target_items: 50
+      max_pages_to_process: 8
+      capture_screenshots: false
+    _processedPluginConfig: {}
+  initial_prompt: |-
+    A curated directory of internal-tool, admin-panel and low-code app builders (Retool alternatives). Include products such as Retool, Appsmith, ToolJet, Budibase, Superblocks, NocoBase, Refine, React Admin, Windmill, ILLA Cloud, Softr, Airtable Interfaces, plus other notable commercial and open-source options. Categories: Internal Tool Builders, Open-Source Admin Panels, Low-Code App Platforms, Database UIs, Workflow Apps, AI App Builders for Internal Tools. For every item capture the official website, a short factual description, pricing model (free, freemium, paid, open source), deployment (cloud or self-hosted), key features and integrations.
+
+    Initial categories: Internal Tool Builders; Open-Source Admin Panels; Low-Code App Platforms; Database UIs; Workflow Apps; AI App Builders for Internal Tools.
+    Target keywords: internal tool builder, retool alternatives, admin panel builder, low-code internal tools.
+
+    Start with these source lists (use the raw README link for GitHub lists):
+    - https://zapier.com/blog/best-internal-tool-builder/
+    - https://www.opensourcealternative.to/category/internal-tool
+    - https://openalternative.co/categories/developer-tools/frameworks-platforms/low-code-no-code
+    - https://awesome-selfhosted.net/tags/software-development---low-code.html
+    - https://github.com/ripienaar/free-for-dev#low-code-platform
+    - https://raw.githubusercontent.com/kairichard/awesome-nocode-lowcode/HEAD/README.md
+    - https://github.com/topics/internal-tools
+
+    Inclusion rules: every item is a real product, service, open-source project or platform in scope; never a statistic, quote, blog post, person or general concept.
+    One item per product. The item URL is the official website (never an affiliate link, review-site page or "top 10" article). Skip discontinued products and sites that no longer resolve.
+    Descriptions: 2-4 factual sentences, no hype; state the pricing model; for open source state the license and link the repository.
+    Each item gets exactly one primary category from the initial categories; do not create near-duplicate categories.
+    Tags where they apply: Open Source, Self-Hosted, Free Plan, Freemium, Paid, Enterprise, API, AI-Powered, plus niche-specific ones.
+    Never use G2, Capterra, GetApp, TrustRadius, AlternativeTo, Product Hunt, SourceForge/Slashdot, There's An AI For That or Toolify as sources.
+model: nvidia/nemotron-3.5-super-vl:free

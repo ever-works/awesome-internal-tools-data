@@ -1,58 +1,216 @@
 - id: freemium
-  name: "Freemium"
+  name: Freemium
 - id: paid
-  name: "Paid"
+  name: Paid
 - id: api
-  name: "API"
+  name: Api
 - id: self-hosted
-  name: "Self-Hosted"
+  name: Self Hosted
 - id: enterprise
-  name: "Enterprise"
+  name: Enterprise
 - id: internal-tools
-  name: "Internal Tools"
+  name: Internal Tools
 - id: open-source
-  name: "Open Source"
+  name: Open Source
 - id: free-plan
-  name: "Free Plan"
+  name: Free Plan
 - id: admin-panels
-  name: "Admin Panels"
+  name: Admin Panels
 - id: low-code
-  name: "Low-Code"
+  name: Low Code
 - id: no-code
-  name: "No-Code"
+  name: No Code
 - id: ai-powered
-  name: "AI-Powered"
+  name: AI Powered
 - id: cloud
-  name: "Cloud"
+  name: Cloud
 - id: plugin-system
-  name: "Plugin System"
+  name: Plugin System
 - id: react
-  name: "React"
+  name: React
 - id: workflow-automation
-  name: "Workflow Automation"
+  name: Workflow Automation
 - id: developer-tools
-  name: "Developer Tools"
+  name: Developer Tools
 - id: client-portals
-  name: "Client Portals"
+  name: Client Portals
 - id: web-apps
-  name: "Web Apps"
+  name: Web Apps
 - id: headless-cms
-  name: "Headless CMS"
+  name: Headless CMS
 - id: data-platform
-  name: "Data Platform"
+  name: Data Platform
 - id: database
-  name: "Database"
+  name: Database
 - id: backend
-  name: "Backend"
+  name: Backend
 - id: mobile-apps
-  name: "Mobile Apps"
+  name: Mobile Apps
 - id: content-management
-  name: "Content Management"
+  name: Content Management
 - id: database-apps
-  name: "Database Apps"
+  name: Database Apps
 - id: code-generation
-  name: "Code Generation"
+  name: Code Generation
 - id: business-apps
-  name: "Business Apps"
+  name: Business Apps
 - id: fair-code
-  name: "Fair-Code"
+  name: Fair-Code
+- id: free-tier
+  name: Free Tier
+- id: javascript
+  name: JavaScript
+- id: workflow-apps
+  name: Workflow Apps
+- id: airtable-alternative
+  name: Airtable Alternative
+- id: visual-builder
+  name: Visual Builder
+- id: supabase
+  name: Supabase
+- id: backend-as-a-service
+  name: Backend As A Service
+- id: website-builder
+  name: Website Builder
+- id: shadcnui
+  name: Shadcn/ui
+- id: business-process
+  name: Business Process
+- id: airtable
+  name: Airtable
+- id: client-portal
+  name: Client Portal
+- id: role-based-permissions
+  name: Role Based Permissions
+- id: dashboard
+  name: Dashboard
+- id: kpi
+  name: Kpi
+- id: sql
+  name: Sql
+- id: collaboration
+  name: Collaboration
+- id: typescript
+  name: TypeScript
+- id: alerts
+  name: Alerts
+- id: free
+  name: Free
+- id: multi-dbms
+  name: Multi DBMS
+- id: mobile-app-builder
+  name: Mobile App Builder
+- id: admin-panel
+  name: Admin Panel
+- id: spreadsheet
+  name: Spreadsheet
+- id: mobile
+  name: Mobile
+- id: java
+  name: Java
+- id: graphql
+  name: Graphql
+- id: realtime
+  name: Realtime
+- id: chat-to-app
+  name: Chat To App
+- id: hosted
+  name: Hosted
+- id: ai-agents
+  name: Ai Agents
+- id: scripts
+  name: Scripts
+- id: api-integration
+  name: Api Integration
+- id: yaml
+  name: YAML
+- id: nodejs
+  name: Node.js
+- id: industrial
+  name: Industrial
+- id: production-management
+  name: Production Management
+- id: free-for-one-user
+  name: Free For One User
+- id: rapid-application-development
+  name: Rapid Application Development
+- id: sandbox
+  name: Sandbox
+- id: business-intelligence
+  name: Business Intelligence
+- id: data-visualization
+  name: Data Visualization
+- id: product-development
+  name: Product Development
+- id: validation
+  name: Validation
+- id: mac
+  name: Mac
+- id: ipad
+  name: IPad
+- id: iphone
+  name: IPhone
+- id: erp
+  name: ERP
+- id: data-apps
+  name: Data Apps
+- id: full-code
+  name: Full Code
+- id: ide
+  name: IDE
+- id: page-builder
+  name: Page Builder
+- id: code-integration
+  name: Code Integration
+- id: web-design
+  name: Web Design
+- id: postgresql
+  name: Postgresql
+- id: form-builder
+  name: Form Builder
+- id: mcp
+  name: Mcp
+- id: crm
+  name: CRM
+- id: proprietary
+  name: Proprietary
+- id: salesforce
+  name: Salesforce
+- id: team-collaboration
+  name: Team Collaboration
+- id: rust
+  name: Rust
+- id: integrations
+  name: Integrations
+- id: permissions
+  name: Permissions
+- id: portal
+  name: Portal
+- id: python
+  name: Python
+- id: web-app-builder
+  name: Web App Builder
+- id: framework
+  name: Framework
+- id: front-end-development
+  name: Front End Development
+- id: static-sites
+  name: Static Sites
+- id: firebase-alternative
+  name: Firebase Alternative
+- id: rest-api
+  name: REST API
+- id: data-query
+  name: Data Query
+- id: analytics
+  name: Analytics
+- id: webflow-alternative
+  name: Webflow Alternative
+- id: automation
+  name: Automation
+- id: paas
+  name: PaaS
+- id: serverless
+  name: Serverless
+- id: microservices
+  name: Microservices

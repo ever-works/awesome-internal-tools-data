@@ -1,14 +1,69 @@
-- url: "https://zapier.com/blog/best-internal-tool-builder/"
-  title: "Zapier — The 8 Best Internal Tool Builders in 2026"
-- url: "https://www.opensourcealternative.to/category/internal-tool"
-  title: "OpenSourceAlternative.to — Internal Tool"
-- url: "https://openalternative.co/categories/developer-tools/frameworks-platforms/low-code-no-code"
-  title: "OpenAlternative — Low-Code/No-Code Platforms"
-- url: "https://awesome-selfhosted.net/tags/software-development---low-code.html"
-  title: "awesome-selfhosted — Software Development - Low Code"
-- url: "https://github.com/ripienaar/free-for-dev#low-code-platform"
-  title: "free-for-dev — section “Low-code Platform”"
-- url: "https://raw.githubusercontent.com/kairichard/awesome-nocode-lowcode/HEAD/README.md"
-  title: "GitHub list — kairichard/awesome-nocode-lowcode (1,198★)"
-- url: "https://github.com/topics/internal-tools"
-  title: "GitHub topic — `internal-tools` (751 repos)"
+- url: https://awesome-selfhosted.net/tags/software-development---low-code.html
+  normalized_url: https://awesome-selfhosted.net/tags/software-development---low-code.html
+  first_seen_at: 2026-11-30T01:21:15.263Z
+  last_attempted_at: 2026-11-30T01:21:15.263Z
+  last_success_at: 2026-11-30T01:21:15.263Z
+  status: success
+  items_created: 5
+  pipeline: agent-pipeline
+- url: https://github.com/ripienaar/free-for-dev#low-code-platform
+  normalized_url: https://github.com/ripienaar/free-for-dev
+  first_seen_at: 2026-11-30T02:18:48.978Z
+  last_attempted_at: 2026-11-30T02:18:48.978Z
+  last_success_at: 2026-11-30T02:18:48.978Z
+  status: success
+  items_created: 17
+  pipeline: agent-pipeline
+- url: https://github.com/topics/internal-tools
+  normalized_url: https://github.com/topics/internal-tools
+  first_seen_at: 2026-11-30T02:24:02.159Z
+  last_attempted_at: 2026-11-30T02:24:02.159Z
+  last_success_at: 2026-11-30T02:24:02.159Z
+  status: success
+  items_created: 4
+  pipeline: agent-pipeline
+- url: https://openalternative.co/categories/developer-tools/frameworks-platforms/low-code-no-code
+  normalized_url: https://openalternative.co/categories/developer-tools/frameworks-platforms/low-code-no-code
+  first_seen_at: 2026-11-30T01:19:27.008Z
+  last_attempted_at: 2026-11-30T01:19:27.008Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL:
+    https://openalternative.co/categories/developer-tools/frameworks-platforms/\
+    low-code-no-code"
+- url: https://raw.githubusercontent.com/kairichard/awesome-nocode-lowcode/HEAD/README.md
+  normalized_url: https://raw.githubusercontent.com/kairichard/awesome-nocode-lowcode/HEAD/README.md
+  first_seen_at: 2026-11-30T01:38:53.357Z
+  last_attempted_at: 2026-11-30T01:38:53.357Z
+  last_success_at: 2026-11-30T01:38:53.357Z
+  status: success
+  items_created: 41
+  pipeline: agent-pipeline
+- url: https://www.minimum-code.com/blog/retool-alternatives
+  normalized_url: https://www.minimum-code.com/blog/retool-alternatives
+  first_seen_at: 2026-11-30T02:25:57.711Z
+  last_attempted_at: 2026-11-30T02:25:57.711Z
+  last_success_at: 2026-11-30T02:25:57.711Z
+  status: success
+  items_created: 3
+  pipeline: agent-pipeline
+- url: https://www.opensourcealternative.to/category/internal-tool
+  normalized_url: https://www.opensourcealternative.to/category/internal-tool
+  first_seen_at: 2026-11-30T01:15:11.202Z
+  last_attempted_at: 2026-11-30T01:15:11.202Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL:
+    https://www.opensourcealternative.to/category/internal-tool"
+- url: https://zapier.com/blog/best-internal-tool-builder/
+  normalized_url: https://zapier.com/blog/best-internal-tool-builder
+  first_seen_at: 2026-11-30T01:14:20.302Z
+  last_attempted_at: 2026-11-30T01:14:20.302Z
+  last_success_at: 2026-11-30T01:14:20.302Z
+  status: success
+  items_created: 4
+  pipeline: agent-pipeline
