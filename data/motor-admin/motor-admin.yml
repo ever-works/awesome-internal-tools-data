@@ -1,0 +1,40 @@
+name: Motor Admin
+description: "Open-source, self-hosted Admin Panel and Business Intelligence
+  software. Provides admin dashboards, SQL editor, and data management
+  capabilities. Repository: https://github.com/getmotoradmin/motoradmin"
+source_url: https://www.getmotoradmin.com/
+category: Open-Source Admin Panels
+tags:
+  - open-source
+  - self-hosted
+  - admin-panel
+  - business-intelligence
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Motor Admin is open-source, self-hosted Admin Panel and Business Intelligence
+  software.
+
+
+  ## Key Features
+
+
+  - Admin panel and dashboards
+
+  - SQL editor for data exploration
+
+  - Data management capabilities
+
+  - Self-hosted deployment
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Open source, free to self-host.
+brand: Motor Admin
+updated_at: 2026-11-30 02:27

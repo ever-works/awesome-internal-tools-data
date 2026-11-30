@@ -1,0 +1,27 @@
+name: Go (123Go.io)
+description: "Low-code platform for enterprise databases. Enables building
+  internal tools and applications on top of enterprise data sources without
+  extensive coding. Pricing: paid enterprise platform."
+source_url: https://www.123Go.io
+category: Low-Code App Platforms
+tags:
+  - low-code
+  - enterprise
+  - database
+featured: false
+markdown: |-
+  ## Overview
+
+  Go (123Go.io) is a low-code platform for enterprise databases.
+
+  ## Key Features
+
+  - Low-code development for enterprise databases
+  - Build internal tools on top of enterprise data sources
+  - Enterprise-grade features
+
+  ## Pricing
+
+  Paid enterprise platform.
+brand: 123Go
+updated_at: 2026-11-30 02:27

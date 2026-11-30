@@ -1,0 +1,35 @@
+name: Zoho Catalyst
+description: Zoho Catalyst is a PaaS/full-stack cloud platform with a generous
+  free tier, enabling developers to build, deploy, and manage serverless cloud
+  applications and functions. It is offered by Zoho as part of its suite of
+  cloud services and includes a free forever plan with usage limits.
+source_url: https://www.zoho.com/catalyst/
+category: Low-Code App Platforms
+tags:
+  - PaaS
+  - Free Plan
+  - Serverless
+featured: false
+markdown: >
+  ## Overview
+
+
+  Zoho Catalyst is a platform-as-a-service (PaaS) and full-stack cloud platform
+  that lets developers build, deploy, and manage serverless applications and
+  cloud functions. It is part of Zoho's cloud services suite and offers a free
+  tier.
+
+
+  ## Pricing
+
+
+  Free tier available with usage limits. Part of Zoho's suite of services, some
+  of which have free plans.
+
+
+  ## Deployment
+
+
+  Cloud (SaaS/PaaS)
+brand: Zoho
+updated_at: 2026-11-30 02:27

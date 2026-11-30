@@ -1,0 +1,43 @@
+name: Lowdefy
+description: An open-source low-code framework to build internal tools, web
+  apps, admin panels, BI dashboards, workflows, and CRUD apps with ease by
+  simply writing YAML.
+source_url: https://lowdefy.com
+category: Low-Code App Platforms
+tags:
+  - Open Source
+  - Self-Hosted
+  - YAML
+markdown: >-
+  ## Overview
+
+
+  Lowdefy is an open-source low-code framework for building internal tools, web
+  apps, admin panels, BI dashboards, workflows, and CRUD apps using YAML.
+
+
+  ## Features
+
+
+  - Build internal tools, web apps, admin panels, BI dashboards, workflows, and
+  CRUD apps
+
+  - Write configuration in YAML
+
+  - Open-source
+
+  - Self-hostable
+
+
+  ## License
+
+
+  Open source.
+
+
+  ## Deployment
+
+
+  Self-hosted.
+brand: Lowdefy
+updated_at: 2026-11-30 02:27

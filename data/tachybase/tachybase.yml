@@ -1,0 +1,40 @@
+name: Tachybase
+description: "Free & Open Source Airtable Alternative that turns any SQL
+  databases into web apps. Open source under GNU AGPLv3, self-hostable.
+  Repository: https://github.com/tachybase/tachybase"
+source_url: https://github.com/tachybase/tachybase
+category: Database UIs
+tags:
+  - open-source
+  - self-hosted
+  - airtable-alternative
+  - web-app-builder
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Tachybase is a free & open source Airtable alternative that turns any SQL
+  database into a web application.
+
+
+  ## Key Features
+
+
+  - Turns SQL databases into web apps
+
+  - Airtable alternative interface
+
+  - Open source under GNU AGPLv3
+
+  - Self-hostable
+
+  - Extensible plugin system
+
+
+  ## Pricing
+
+
+  Free and open source under GNU AGPLv3 license.
+brand: Tachybase
+updated_at: 2026-11-30 02:27

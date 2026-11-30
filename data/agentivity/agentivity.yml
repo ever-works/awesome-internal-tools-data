@@ -1,0 +1,37 @@
+name: Agentivity
+description: Build teams of AI agents and workflows without code. Each agent has
+  its own role, information, and tools, with a manager agent that can split work
+  and a person who can approve before anything goes out. Can be hosted or
+  self-hosted with Docker.
+source_url: https://www.agentivity.io
+category: AI App Builders for Internal Tools
+tags:
+  - AI-Powered
+  - Self-Hosted
+  - Workflow Apps
+markdown: >-
+  ## Overview
+
+
+  Agentivity is a platform for building teams of AI agents and workflows without
+  code.
+
+
+  ## Features
+
+
+  - Each agent has its own role, information, and tools
+
+  - Manager agent can split work among agents
+
+  - Human approval step before anything goes out
+
+  - Hosted or self-hosted with Docker
+
+
+  ## Deployment
+
+
+  Cloud-hosted or self-hosted via Docker.
+brand: Agentivity
+updated_at: 2026-11-30 02:27

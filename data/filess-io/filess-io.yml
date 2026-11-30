@@ -1,0 +1,41 @@
+name: filess.io
+description: filess.io is a free platform where you can create two databases
+  with up to 10 MB per database for supported DBMS including MySQL, MariaDB,
+  MongoDB, and PostgreSQL.
+source_url: https://filess.io
+category: Database UIs
+tags:
+  - free
+  - database
+  - multi-DBMS
+markdown: >-
+  ## Overview
+
+
+  filess.io is a platform that lets you create two databases with up to 10 MB
+  per database for free.
+
+
+  ## Supported DBMS
+
+
+  - MySQL
+
+  - MariaDB
+
+  - MongoDB
+
+  - PostgreSQL
+
+
+  ## Pricing
+
+
+  Free: two databases with up to 10 MB per database.
+
+
+  ## Deployment
+
+
+  Cloud-hosted.
+updated_at: 2026-11-30 02:27

@@ -1,0 +1,42 @@
+name: Tego
+description: Tego is a pluggable Node.js framework for building customizable
+  development platforms. It enables developers to create their own
+  no-code/low-code systems or event-driven applications, with a core focused on
+  stability and environment adaptability.
+source_url: https://tego.dev
+category: Low-Code App Platforms
+tags:
+  - open-source
+  - Node.js
+  - framework
+  - TypeScript
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Tego is a pluggable Node.js framework for building customizable development
+  platforms. It enables developers to create their own no-code/low-code systems
+  or event-driven applications.
+
+
+  ## Key Features
+
+
+  - Pluggable Node.js framework
+
+  - Customizable development platform builder
+
+  - Supports no-code/low-code systems
+
+  - Supports event-driven applications
+
+  - Core focused on stability and environment adaptability
+
+
+  ## Pricing
+
+
+  Open source project.
+brand: Tego
+updated_at: 2026-11-30 02:27

@@ -1,0 +1,43 @@
+name: Metabase
+description: Easy, open source way for everyone in your company to ask questions
+  and learn from data. Provides business intelligence and data visualization
+  with a user-friendly query builder. Open source under AGPLv3, with cloud and
+  self-hosted options.
+source_url: https://www.metabase.com/
+category: Database UIs
+tags:
+  - open-source
+  - self-hosted
+  - business-intelligence
+  - data-visualization
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Metabase is an open source business intelligence tool that lets everyone in a
+  company ask questions and learn from data without writing SQL.
+
+
+  ## Key Features
+
+
+  - User-friendly query builder without SQL
+
+  - Data visualization and dashboards
+
+  - SQL editor for advanced users
+
+  - Scheduled pulses and alerts
+
+  - Open source under AGPLv3
+
+  - Cloud and self-hosted deployment
+
+
+  ## Pricing
+
+
+  Open source (AGPLv3); paid cloud and enterprise plans available.
+brand: Metabase
+updated_at: 2026-11-30 02:27

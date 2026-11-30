@@ -1,0 +1,29 @@
+name: Trevor
+description: "Query your live data, without code. Provides a natural language
+  interface for exploring and analyzing data from connected databases and data
+  sources. Pricing: freemium with paid plans."
+source_url: https://www.trevor.io
+category: Database UIs
+tags:
+  - no-code
+  - data-query
+  - analytics
+  - freemium
+featured: false
+markdown: |-
+  ## Overview
+
+  Trevor lets you query your live data without writing code.
+
+  ## Key Features
+
+  - Natural language data queries
+  - Connect to live databases
+  - Data exploration and analysis
+  - No SQL required
+
+  ## Pricing
+
+  Freemium model with paid plans for advanced features.
+brand: Trevor
+updated_at: 2026-11-30 02:27

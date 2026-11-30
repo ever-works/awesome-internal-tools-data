@@ -1,0 +1,40 @@
+name: ILLA Cloud
+description: A low-code platform for developers to build internal tools in
+  minutes. Provides drag-and-drop components, data source connections, and
+  self-hosting options. Open source with cloud and self-hosted deployment.
+source_url: https://www.illacloud.com/
+category: Internal Tool Builders
+tags:
+  - low-code
+  - internal-tools
+  - open-source
+  - self-hosted
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ILLA Cloud is a low-code platform for developers to build internal tools in
+  minutes.
+
+
+  ## Key Features
+
+
+  - Drag-and-drop component library
+
+  - Connect to databases and APIs
+
+  - JavaScript support for custom logic
+
+  - Self-hosted and cloud deployment
+
+  - Role-based access control
+
+
+  ## Pricing
+
+
+  Open source with cloud hosted and self-hosted options.
+brand: ILLA Cloud
+updated_at: 2026-11-30 02:27

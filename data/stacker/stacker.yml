@@ -1,0 +1,53 @@
+name: Stacker
+description: Creates clean portals on top of live spreadsheet data without
+  requiring raw databases or APIs. Designed for tech-adjacent managers who
+  understand spreadsheet formulas and want to avoid complex backend setup.
+  Offers row-level permissions and built-in team access control.
+source_url: https://stacker.ai/
+category: Database UIs
+tags:
+  - no-code
+  - spreadsheet
+  - permissions
+  - portal
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Stacker creates clean portals on top of live spreadsheet data. It is designed
+  for tech-adjacent managers who understand spreadsheet formulas and want to
+  avoid raw databases or APIs. The platform offers row-level permissions and
+  built-in team access control with no code required.
+
+
+  ## Key Features
+
+
+  - No code required
+
+  - Row-level permissions
+
+  - Built-in team access control
+
+  - Works on top of live spreadsheet data
+
+  - Clean portal interfaces
+
+
+  ## Limitations
+
+
+  - Layout components are rigid
+
+  - Cannot build complex workflows
+
+  - Per-user pricing scales aggressively
+
+
+  ## Pricing
+
+
+  Per-user pricing model
+brand: Stacker
+updated_at: 2026-11-30 02:27

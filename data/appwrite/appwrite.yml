@@ -1,0 +1,38 @@
+name: Appwrite
+description: Open-source end-to-end backend server for web, native, and mobile
+  developers. Provides authentication, database, storage, and serverless
+  functions via REST APIs. Self-hostable under the BSD-3-Clause license.
+source_url: https://appwrite.io/
+category: Low-Code App Platforms
+tags:
+  - Open Source
+  - Self-Hosted
+  - API
+  - Backend-as-a-Service
+markdown: >-
+  ## Overview
+
+
+  Appwrite is an open-source backend-as-a-service (BaaS) platform that abstracts
+  common backend tasks into simple REST APIs. It supports authentication,
+  database management, file storage, and serverless functions.
+
+
+  ## Deployment
+
+
+  Self-hosted via Docker. Cloud hosting available through Appwrite Cloud.
+
+
+  ## License
+
+
+  BSD-3-Clause. Source code available on GitHub.
+
+
+  ## Pricing
+
+
+  Free self-hosted option. Paid cloud plans available.
+brand: Appwrite Inc
+updated_at: 2026-11-30 02:27

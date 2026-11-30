@@ -1,0 +1,37 @@
+name: Draxlr
+description: "Build Dashboards, Get Alerts. Provides dashboard creation and
+  alerting capabilities for SQL databases. Pricing: freemium with paid plans."
+source_url: https://www.draxlr.com
+category: Database UIs
+tags:
+  - dashboard
+  - alerts
+  - sql
+  - freemium
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Draxlr enables building dashboards and getting alerts from SQL databases
+  without code.
+
+
+  ## Key Features
+
+
+  - Dashboard builder for SQL databases
+
+  - Alerting and notifications
+
+  - Data visualization
+
+  - Scheduled reports
+
+
+  ## Pricing
+
+
+  Freemium model with paid plans.
+brand: Draxlr
+updated_at: 2026-11-30 02:27

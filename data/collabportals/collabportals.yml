@@ -1,0 +1,28 @@
+name: CollabPortals
+description: "Turn your Airtable base into a branded client portal with
+  role-based permissions and custom views. Pricing: paid platform."
+source_url: https://www.collabportals.com
+category: Internal Tool Builders
+tags:
+  - airtable
+  - client-portal
+  - role-based-permissions
+  - paid
+featured: false
+markdown: |-
+  ## Overview
+
+  CollabPortals turns your Airtable base into a branded client portal.
+
+  ## Key Features
+
+  - Branded client portals from Airtable bases
+  - Role-based permissions
+  - Custom views
+  - Client-facing portal interface
+
+  ## Pricing
+
+  Paid platform.
+brand: CollabPortals
+updated_at: 2026-11-30 02:27

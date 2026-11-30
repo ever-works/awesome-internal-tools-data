@@ -1,0 +1,52 @@
+name: 8base
+description: 8base is a full-stack low-code development platform built for
+  JavaScript developers on top of MySQL and GraphQL with a serverless
+  backend-as-a-service. It includes a UI app builder for quickly creating web
+  applications and offers a free tier with 2,500 rows, 500 storage, 1Gb/h
+  serverless computing, and 5 client app users.
+source_url: https://8base.com
+category: Low-Code App Platforms
+tags:
+  - low-code
+  - free tier
+  - JavaScript
+markdown: >-
+  ## Overview
+
+
+  8base is a full-stack low-code development platform built for JavaScript
+  developers, built on top of MySQL and GraphQL with a serverless
+  backend-as-a-service.
+
+
+  ## Features
+
+
+  - UI app builder for rapid web application development
+
+  - MySQL and GraphQL backend
+
+  - Serverless computing backend-as-a-service
+
+  - JavaScript developer focused
+
+
+  ## Pricing
+
+
+  Free tier includes:
+
+  - Rows: 2,500
+
+  - Storage: 500
+
+  - Serverless computing: 1Gb/h
+
+  - Client app users: 5
+
+
+  ## Deployment
+
+
+  Cloud-hosted.
+updated_at: 2026-11-30 02:27

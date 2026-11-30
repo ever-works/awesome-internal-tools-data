@@ -1,0 +1,30 @@
+name: Webstudio
+description: Open-source alternative to Webflow. The free plan offers unlimited
+  websites on their domain, five websites with custom domains, ten thousand page
+  views per month, and 2 GB asset storage.
+source_url: https://webstudio.io/
+category: Low-Code App Platforms
+tags:
+  - Open Source
+  - Self-Hosted
+  - Webflow Alternative
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Webstudio is an open-source alternative to Webflow.
+
+  ## Features
+
+  - Unlimited websites on Webstudio domain
+  - Five websites with custom domains
+  - Ten thousand page views per month
+  - 2 GB asset storage
+  - Open-source
+
+  ## Pricing
+
+  Free plan available.
+brand: Webstudio
+updated_at: 2026-11-30 02:27

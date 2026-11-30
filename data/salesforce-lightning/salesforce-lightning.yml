@@ -1,0 +1,52 @@
+name: Salesforce Lightning
+description: A platform-native framework for building customized layouts inside
+  Salesforce CRM. Provides native access to the entire Salesforce data schema
+  without external API management. Only viable if customer data, sales records,
+  and business automation already live completely inside Salesforce.
+source_url: https://www.salesforce.com/
+category: Internal Tool Builders
+tags:
+  - enterprise
+  - CRM
+  - proprietary
+  - salesforce
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Salesforce Lightning is a platform-native framework for building customized
+  layouts inside your CRM. It provides native access to the entire Salesforce
+  data schema with no external API management required. Built specifically for
+  CRM workflows, it is only viable if your customer data, sales records, and
+  business automation routines already live completely inside Salesforce.
+
+
+  ## Key Features
+
+
+  - Native access to entire Salesforce data schema
+
+  - No external API management required
+
+  - Built for CRM workflows
+
+  - Platform-native customization
+
+
+  ## Limitations
+
+
+  - Proprietary framework requiring Salesforce-specific expertise
+
+  - Only useful if already on Salesforce
+
+  - High switching cost
+
+
+  ## Pricing
+
+
+  Part of Salesforce platform licensing (enterprise pricing)
+brand: Salesforce
+updated_at: 2026-11-30 02:27

@@ -1,0 +1,39 @@
+name: Mendix
+description: A rapid application development platform for enterprises, offering
+  unlimited accessible sandbox environments supporting total users, with 0.5 GB
+  storage and 1 GB RAM per app. Studio and Studio Pro IDEs are included in the
+  free tier.
+source_url: https://mendix.com/
+category: Low-Code App Platforms
+tags:
+  - rapid-application-development
+  - enterprise
+  - free-tier
+  - sandbox
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Mendix is a rapid application development platform for enterprises.
+
+
+  ## Features
+
+
+  - Unlimited accessible sandbox environments
+
+  - Support for total users
+
+  - 0.5 GB storage and 1 GB RAM per app
+
+  - Studio and Studio Pro IDEs included in the free tier
+
+
+  ## Pricing
+
+
+  Free tier includes unlimited sandbox environments, 0.5 GB storage and 1 GB RAM
+  per app, and access to Studio and Studio Pro IDEs.
+brand: Mendix
+updated_at: 2026-11-30 02:27

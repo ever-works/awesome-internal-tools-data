@@ -1,0 +1,36 @@
+name: FlutterFlow
+description: FlutterFlow is a browser-based drag-and-drop interface for building
+  mobile apps using Flutter. It enables visual UI construction and Flutter code
+  generation without requiring a local Flutter SDK installation. The source
+  listing does not specify pricing, deployment options, or integrations.
+source_url: https://flutterflow.io
+category: Low-Code App Platforms
+tags:
+  - low-code
+  - mobile-app-builder
+featured: false
+markdown: >-
+  ## Overview
+
+
+  FlutterFlow is a browser-based drag-and-drop interface for building mobile
+  apps using Flutter. It allows visual UI construction and Flutter code
+  generation.
+
+
+  ## Features
+
+
+  - Browser-based Flutter app builder
+
+  - Drag-and-drop interface design
+
+  - Flutter code generation
+
+
+  ## Pricing
+
+
+  Pricing information is not specified in the source listing.
+brand: FlutterFlow
+updated_at: 2026-11-30 02:27

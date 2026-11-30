@@ -1,0 +1,30 @@
+name: Dashbase
+description: "Build collaborative KPI dashboards from your SQL database.
+  Provides dashboard creation and collaboration features for teams working with
+  SQL data. Pricing: freemium with paid plans."
+source_url: https://www.dashbase.ai
+category: Database UIs
+tags:
+  - dashboard
+  - kpi
+  - sql
+  - collaboration
+  - freemium
+featured: false
+markdown: |-
+  ## Overview
+
+  Dashbase enables building collaborative KPI dashboards from SQL databases.
+
+  ## Key Features
+
+  - KPI dashboard builder
+  - SQL database connectivity
+  - Team collaboration features
+  - Data visualization
+
+  ## Pricing
+
+  Freemium model with paid plans.
+brand: Dashbase
+updated_at: 2026-11-30 02:27

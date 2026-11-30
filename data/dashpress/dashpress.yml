@@ -1,0 +1,35 @@
+name: Dashpress
+description: Dashpress is a low-code tool that generates powerful admin apps
+  without writing code. Users can run `npx dashpress` to scaffold admin
+  applications quickly, supporting rapid internal tool development.
+source_url: https://dashpress.dev
+category: Low-Code App Platforms
+tags:
+  - low-code
+  - admin panels
+  - TypeScript
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Dashpress generates powerful admin apps without writing a single line of code.
+  Users can run `npx dashpress` to scaffold admin applications quickly.
+
+
+  ## Key Features
+
+
+  - No-code admin app generation
+
+  - CLI-based scaffolding via `npx dashpress`
+
+  - TypeScript-based
+
+
+  ## Pricing
+
+
+  Open source project.
+brand: Dashpress
+updated_at: 2026-11-30 02:27

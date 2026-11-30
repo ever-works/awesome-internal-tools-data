@@ -1,0 +1,30 @@
+name: SeaTable
+description: SeaTable is a flexible, spreadsheet-like database built by the
+  Seafile team. It offers unlimited tables, 2,000 lines per base, 1-month
+  versioning, and supports up to 25 team members.
+source_url: https://seatable.io
+category: Database UIs
+tags:
+  - spreadsheet
+  - database
+  - team-collaboration
+markdown: |-
+  ## Overview
+
+  SeaTable is a flexible, spreadsheet-like database built by the Seafile team.
+
+  ## Features
+
+  - Unlimited tables
+  - 2,000 lines per base
+  - 1-month versioning
+  - Up to 25 team members
+
+  ## Pricing
+
+  Free plan included.
+
+  ## Deployment
+
+  Cloud-hosted.
+updated_at: 2026-11-30 02:27

@@ -1,0 +1,40 @@
+name: Rowflare
+description: "Open source Airtable alternative with views, formulas, automations
+  and an MCP server; self-hosts on your own Cloudflare account. Repository:
+  https://github.com/rowflare/rowflare"
+source_url: https://rowflare.com
+category: Database UIs
+tags:
+  - open-source
+  - self-hosted
+  - airtable-alternative
+  - mcp
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Rowflare is an open source Airtable alternative with views, formulas,
+  automations and an MCP server.
+
+
+  ## Key Features
+
+
+  - Spreadsheet-like views and formulas
+
+  - Automations
+
+  - MCP server integration
+
+  - Self-hosts on Cloudflare
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Open source, free to self-host.
+brand: Rowflare
+updated_at: 2026-11-30 02:27

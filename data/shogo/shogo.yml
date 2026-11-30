@@ -1,0 +1,48 @@
+name: Shogo
+description: Open-source platform for building AI agents that read from your
+  systems, take actions, and run workflows end to end. TypeScript monorepo,
+  self-hostable; SDK and client libraries MIT-licensed with server components
+  AGPL-3.0.
+source_url: https://shogo.ai
+category: AI App Builders for Internal Tools
+tags:
+  - Open Source
+  - Self-Hosted
+  - AI-Powered
+  - TypeScript
+markdown: >-
+  ## Overview
+
+
+  Shogo is an open-source platform for building AI agents that read from your
+  systems, take actions, and run workflows end to end.
+
+
+  ## Features
+
+
+  - AI agents that read from systems and take actions
+
+  - End-to-end workflow execution
+
+  - TypeScript monorepo
+
+  - Self-hostable
+
+  - SDK and client libraries MIT-licensed
+
+  - Server components AGPL-3.0
+
+
+  ## License
+
+
+  MIT (SDK and client libraries), AGPL-3.0 (server components)
+
+
+  ## Deployment
+
+
+  Self-hosted.
+brand: Shogo
+updated_at: 2026-11-30 02:27

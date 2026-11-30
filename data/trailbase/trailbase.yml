@@ -1,0 +1,38 @@
+name: TrailBase
+description: Open-source, sub-millisecond, single-executable Firebase
+  alternative with type-safe REST and realtime APIs, built-in JS/TS runtime,
+  authentication, and admin UI.
+source_url: https://trailbase.com/
+category: Low-Code App Platforms
+tags:
+  - Open Source
+  - Self-Hosted
+  - Firebase Alternative
+  - REST API
+markdown: >-
+  ## Overview
+
+
+  TrailBase is an open-source Firebase alternative delivered as a single
+  executable. It provides type-safe REST APIs, realtime APIs, built-in
+  JavaScript/TypeScript runtime, authentication, and an admin UI.
+
+
+  ## Deployment
+
+
+  Single executable with Docker support.
+
+
+  ## License
+
+
+  OSL-3.0. Source code available on GitHub.
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: TrailBase
+updated_at: 2026-11-30 02:27

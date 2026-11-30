@@ -1,0 +1,29 @@
+name: Busabase
+description: "Open source self-hosted workspace and database for AI agents
+  (Claude Code, Codex, or any MCP client). Turns agent output into data, docs,
+  skills and small apps you can reuse, with every change carrying its own diff,
+  author and history. Pricing: open source with self-hosting option."
+source_url: https://busabase.com
+category: Open-Source Admin Panels
+tags:
+  - open-source
+  - self-hosted
+  - ai-powered
+featured: false
+markdown: |-
+  ## Overview
+
+  Busabase is an open source self-hosted workspace and database for AI agents.
+
+  ## Key Features
+
+  - Turns agent output into data, docs, skills and small apps you can reuse
+  - Every change carries its own diff, author and history
+  - Works with Claude Code, Codex, or any MCP client
+  - Open source and self-hostable
+
+  ## Pricing
+
+  Open source, free to self-host.
+brand: Busabase
+updated_at: 2026-11-30 02:27

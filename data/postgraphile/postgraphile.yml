@@ -1,0 +1,41 @@
+name: PostGraphile
+description: "Extensible high-performance automatic GraphQL API for PostgreSQL.
+  Automatically generates a GraphQL schema from PostgreSQL database structure.
+  Open source under MIT license, self-hostable. Repository:
+  https://github.com/graphile/postgraphile"
+source_url: https://www.graphile.org/
+category: Database UIs
+tags:
+  - open-source
+  - graphql
+  - postgresql
+  - api
+featured: false
+markdown: >-
+  ## Overview
+
+
+  PostGraphile is an extensible high-performance automatic GraphQL API for
+  PostgreSQL databases.
+
+
+  ## Key Features
+
+
+  - Automatically generates GraphQL schema from PostgreSQL
+
+  - High-performance with smart SQL generation
+
+  - Realtime subscriptions support
+
+  - Extensible via plugins
+
+  - Open source under MIT license
+
+
+  ## Pricing
+
+
+  Free and open source under MIT license.
+brand: Graphile
+updated_at: 2026-11-30 02:27

@@ -1,0 +1,27 @@
+name: ResponseVault
+description: "Grid-based form builder for custom apps. Enables collecting form
+  submissions with a grid interface that can be embedded in custom applications.
+  Pricing: freemium with paid plans."
+source_url: https://ResponseVault.com
+category: Internal Tool Builders
+tags:
+  - form-builder
+  - freemium
+  - api
+featured: false
+markdown: |-
+  ## Overview
+
+  ResponseVault is a grid-based form builder for custom applications.
+
+  ## Key Features
+
+  - Grid-based form builder
+  - Embed forms in custom apps
+  - Collect and manage form submissions
+
+  ## Pricing
+
+  Freemium model with paid plans.
+brand: ResponseVault
+updated_at: 2026-11-30 02:27

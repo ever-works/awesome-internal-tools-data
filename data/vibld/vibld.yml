@@ -1,0 +1,36 @@
+name: Vibld
+description: "Open-source AI app builder: describe an app in plain English and
+  get a React, TypeScript and Vite repo you can self-host or publish to GitHub,
+  Cloudflare or Docker."
+source_url: https://vibld.com
+category: AI App Builders for Internal Tools
+tags:
+  - Open Source
+  - Self-Hosted
+  - AI-Powered
+  - React
+  - TypeScript
+markdown: >-
+  ## Overview
+
+
+  Vibld is an open-source AI app builder that generates a React, TypeScript and
+  Vite repository from a plain English description.
+
+
+  ## Features
+
+
+  - Describe an app in plain English
+
+  - Get a React, TypeScript and Vite repo
+
+  - Self-host or publish to GitHub, Cloudflare, or Docker
+
+
+  ## License
+
+
+  Open source.
+brand: Vibld
+updated_at: 2026-11-30 02:27
