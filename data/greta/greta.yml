@@ -3,7 +3,7 @@ description: "AI app builder from Quest Labs that turns a chat description into 
   full-stack internal tool or app with database, authentication and access
   rules, deployed to a live URL. Pricing: free plan with paid plans."
 source_url: https://greta.sh
-category: Low-Code App Platforms
+category: AI App Builders for Internal Tools
 tags:
   - ai
   - app-builder
