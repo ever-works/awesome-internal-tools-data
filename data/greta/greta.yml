@@ -1,0 +1,43 @@
+name: Greta
+description: "AI app builder from Quest Labs that turns a chat description into a
+  full-stack internal tool or app with database, authentication and access
+  rules, deployed to a live URL. Pricing: free plan with paid plans."
+source_url: https://greta.sh
+category: AI App Builders for Internal Tools
+tags:
+  - ai
+  - app-builder
+  - full-stack
+  - database
+  - freemium
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Greta is an AI app builder from Quest Labs. Describe the tool you need in
+  plain language and Greta writes the frontend, backend and database, adds
+  login and role-based access, and deploys it to a live URL. Changes are made
+  by chatting.
+
+
+  ## Key Features
+
+
+  - Chat-to-app generation (frontend, backend, database)
+
+  - Built-in authentication and access rules
+
+  - One-click deploy to a live URL
+
+  - Iterative edits through chat
+
+  - Self-growing marketing websites with approved SEO pages
+
+
+  ## Pricing
+
+
+  Freemium model with paid plans.
+brand: Greta
+updated_at: 2026-12-04 00:50
