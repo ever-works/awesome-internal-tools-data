@@ -1,0 +1,13 @@
+name: "Fillferry for Google Sheets"
+description: "Fillferry fills a PDF form from your Google Sheet: one filled PDF per row, saved in the Drive folder you choose, with each file's link written next to its row. It works with government, tax, insurance, HR, school and medical forms, or any fillable PDF you made yourself. Fields are matched to your column names automatically, and dates and money come out in the form's own format. Free trial: 50 filled PDFs or 14 days. Then $40/month or $199/year."
+source_url: "https://addons.greatwork.company/sheets-pdf-fill?ref=everworks"
+category: "Workflow Apps"
+tags:
+  - "paid"
+  - "workflow-automation"
+  - "automation"
+  - "api"
+  - "spreadsheet"
+icon_url: "https://icons.duckduckgo.com/ip3/addons.greatwork.company.ico"
+markdown: "## Overview\n\nFillferry fills a PDF form from your Google Sheet: one filled PDF per row, saved in the Drive folder you choose, with each file's link written next to its row. It works with government, tax, insurance, HR, school and medical forms, or any fillable PDF you made yourself. Fields are matched to your column names automatically, and dates and money come out in the form's own format. Free trial: 50 filled PDFs or 14 days. Then $40/month or $199/year.\n\n## Features\n\n- One filled PDF per sheet row, no 20-row cap\n- Automatic column-to-field matching, plus combined columns like {First name} {Last name}\n- Checkboxes, option buttons, dropdowns, list boxes and character-box fields\n- The form's own date and number formats, or ones you pick\n\n## Pricing\n\nPaid. Starts at $40/month.\n\n## Links\n\n- Website: <https://addons.greatwork.company/sheets-pdf-fill?ref=everworks>\n"
+updated_at: "2026-12-15 04:41"
