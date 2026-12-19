@@ -1,0 +1,12 @@
+name: "Form Mailroom for Google Forms"
+description: "Form Mailroom is a Google Forms add-on that emails the right people every time a response comes in. Notify as many people as you want with To, Cc and Bcc, route by answer (Department is Sales goes to sales@), email an address typed into the form, and send respondents a confirmation with a copy of their answers. Free trial of 100 responses or 14 days, then $49 a year or $5.99 a month."
+source_url: "https://addons.greatwork.company/forms-notify?ref=everworks"
+category: "Workflow Apps"
+tags:
+  - "paid"
+  - "workflow-automation"
+  - "automation"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/addons.greatwork.company.ico"
+markdown: "## Overview\n\nForm Mailroom is a Google Forms add-on that emails the right people every time a response comes in. Notify as many people as you want with To, Cc and Bcc, route by answer (Department is Sales goes to sales@), email an address typed into the form, and send respondents a confirmation with a copy of their answers. Free trial of 100 responses or 14 days, then $49 a year or $5.99 a month.\n\n## Features\n\n- Unlimited recipients with To, Cc and Bcc\n- Conditional routing by answer, with all or any conditions (is, is not, contains, any of, greater than, less than, empty)\n- Recipients taken from an answer, such as {{Manager email}}\n- Respondent confirmation email with a copy of their answers and an edit link\n\n## Pricing\n\nPaid. Starts at $5.99 a month.\n\n## Links\n\n- Website: <https://addons.greatwork.company/forms-notify?ref=everworks>\n"
+updated_at: "2026-12-19 14:51"
