@@ -9,10 +9,6 @@ Manor AI builds AI workspaces for businesses, where AI agents run tasks on the t
 - Hosted version, Manor Cloud
 - Self-hosting with Docker Compose
 
-## License
-
-Source-available under the Sustainable Use License 1.0, which allows internal business, non-commercial and personal use. It is not an open-source license.
-
 ## Links
 
 - Repository: <https://github.com/manor-os/manor-ai>
