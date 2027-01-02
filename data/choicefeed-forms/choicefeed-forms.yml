@@ -1,0 +1,12 @@
+name: "Choicefeed for Google Forms"
+description: "Choicefeed fills the options of your Google Form questions from a column in Google Sheets, and keeps them up to date. It works with dropdown, multiple choice, checkbox and grid questions, any spreadsheet, any tab, any column. Combine columns into one label, filter rows, sort A to Z or in number order, limit the list length, and remove duplicates and blanks. Optionally remove options already chosen in the form's responses, so each time slot or item goes to one person."
+source_url: "https://addons.greatwork.company/forms-choices-from-sheet?ref=everworks"
+category: "Workflow Apps"
+tags:
+  - "paid"
+  - "workflow-automation"
+  - "automation"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/addons.greatwork.company.ico"
+markdown: "## Overview\n\nChoicefeed fills the options of your Google Form questions from a column in Google Sheets, and keeps them up to date. It works with dropdown, multiple choice, checkbox and grid questions, any spreadsheet, any tab, any column. Combine columns into one label, filter rows, sort A to Z or in number order, limit the list length, and remove duplicates and blanks. Optionally remove options already chosen in the form's responses, so each time slot or item goes to one person.\n\n## Features\n\n- Fill dropdown, multiple choice, checkbox and grid questions from Google Sheets\n- Any spreadsheet, any tab, any column; header row skipped for you\n- Combine columns into one label, filter rows, sort, limit list length\n- Removes duplicates and blank rows and cleans stray spaces\n\n## Pricing\n\nPaid. Starts at $6.99 a month.\n\n## Links\n\n- Website: <https://addons.greatwork.company/forms-choices-from-sheet?ref=everworks>\n"
+updated_at: "2027-01-02 18:18"
